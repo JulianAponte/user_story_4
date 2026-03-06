@@ -1,0 +1,166 @@
+[{
+  "_id": {
+    "$oid": "69a7f3d832169fa2c77f3f31"
+  },
+  "title": "Interstellar",
+  "type": "movie",
+  "genre": [
+    "Sci-Fi",
+    "Drama"
+  ],
+  "duration": 169,
+  "releaseYear": 2014,
+  "rating": 4.8,
+  "actors": [
+    {
+      "name": "Matthew McConaughey",
+      "role": "Cooper"
+    },
+    {
+      "name": "Anne Hathaway",
+      "role": "Brand"
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-01-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a7f3d832169fa2c77f3f32"
+  },
+  "title": "Dark",
+  "type": "series",
+  "genre": [
+    "Sci-Fi",
+    "Thriller",
+    "Mystery"
+  ],
+  "seasons": 3,
+  "episodes": 26,
+  "releaseYear": 2017,
+  "rating": 4.6,
+  "actors": [
+    {
+      "name": "Louis Hofmann",
+      "role": "Jonas"
+    },
+    {
+      "name": "Lisa Vicari",
+      "role": "Martha"
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-01-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a7f3d832169fa2c77f3f33"
+  },
+  "title": "The Social Network",
+  "type": "movie",
+  "genre": [
+    "Drama",
+    "Biography"
+  ],
+  "duration": 120,
+  "releaseYear": 2010,
+  "rating": 4.4,
+  "actors": [
+    {
+      "name": "Jesse Eisenberg",
+      "role": "Mark Zuckerberg"
+    },
+    {
+      "name": "Andrew Garfield",
+      "role": "Eduardo Saverin"
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-01-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a7f3e532169fa2c77f3f34"
+  },
+  "title": "Interstellar",
+  "type": "movie",
+  "genre": [
+    "Sci-Fi",
+    "Drama"
+  ],
+  "duration": 169,
+  "releaseYear": 2014,
+  "rating": 4.8,
+  "actors": [
+    {
+      "name": "Matthew McConaughey",
+      "role": "Cooper"
+    },
+    {
+      "name": "Anne Hathaway",
+      "role": "Brand"
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-01-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a7f3e532169fa2c77f3f35"
+  },
+  "title": "Dark",
+  "type": "series",
+  "genre": [
+    "Sci-Fi",
+    "Thriller",
+    "Mystery"
+  ],
+  "seasons": 3,
+  "episodes": 26,
+  "releaseYear": 2017,
+  "rating": 4.6,
+  "actors": [
+    {
+      "name": "Louis Hofmann",
+      "role": "Jonas"
+    },
+    {
+      "name": "Lisa Vicari",
+      "role": "Martha"
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-01-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a7f3e532169fa2c77f3f36"
+  },
+  "title": "The Social Network",
+  "type": "movie",
+  "genre": [
+    "Drama",
+    "Biography"
+  ],
+  "duration": 120,
+  "releaseYear": 2010,
+  "rating": 4.4,
+  "actors": [
+    {
+      "name": "Jesse Eisenberg",
+      "role": "Mark Zuckerberg"
+    },
+    {
+      "name": "Andrew Garfield",
+      "role": "Eduardo Saverin"
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-01-10T00:00:00.000Z"
+  }
+}]
